@@ -1,0 +1,568 @@
+{
+  "version": "2026.12.17.1",
+  "schemaVersion": 1,
+  "publishedAt": "2026-12-17",
+  "sources": [
+    { "id": "TT105-PL1-MucI", "title": "Tiêu chuẩn phân loại theo thể lực", "documentNumber": "105/2023/TT-BQP", "issuedDate": "2023-12-06", "effectiveDate": "2024-01-20", "url": "https://luatvietnam.vn/y-te/van-ban-hop-nhat-88-vbhn-bqp-2025-hop-nhat-thong-tu-quy-dinh-tieu-chuan-suc-khoe-kham-suc-khoe-cho-cac-doi-tuong-thuoc-pham-vi-quan-ly-cua-bo-quoc-phong-419241-d5.html", "note": "Mục I Phụ lục I, đối chiếu VBHN 88/VBHN-BQP" },
+    { "id": "TT105-PL1-MucII-1", "title": "Thị lực", "documentNumber": "105/2023/TT-BQP", "issuedDate": "2023-12-06", "effectiveDate": "2024-01-20", "url": "", "note": "Mục 1, Mục II Phụ lục I" },
+    { "id": "TT105-PL1-MucII-2-3", "title": "Tật khúc xạ", "documentNumber": "105/2023/TT-BQP", "issuedDate": "2023-12-06", "effectiveDate": "2024-01-20", "url": "", "note": "Mục 2, 3, Mục II Phụ lục I" },
+    { "id": "TT105-PL1-MucII-99", "title": "Huyết áp", "documentNumber": "105/2023/TT-BQP", "issuedDate": "2023-12-06", "effectiveDate": "2024-01-20", "url": "", "note": "Mục 99 và chú dẫn Số 99" },
+    { "id": "TT105-PL1-MucII-101", "title": "Mạch", "documentNumber": "105/2023/TT-BQP", "issuedDate": "2023-12-06", "effectiveDate": "2024-01-20", "url": "", "note": "Mục 101 và chú dẫn Số 101" },
+    { "id": "TT106-2025-D1K8", "title": "Sửa chú dẫn cách cho điểm thị lực", "documentNumber": "106/2025/TT-BQP", "issuedDate": "2025-09-30", "effectiveDate": "2025-09-30", "url": "https://luatvietnam.vn/y-te/thong-tu-106-2025-tt-bqp-sua-doi-tieu-chuan-suc-khoe-bo-quoc-phong-413220-d1.html", "note": "Khoản 8 Điều 1" },
+    { "id": "TT68-2025-D1K1", "title": "Điều kiện tuyển chọn công dân nhập ngũ", "documentNumber": "68/2025/TT-BQP", "issuedDate": "2025-07-03", "effectiveDate": "2025-07-01", "url": "https://luatvietnam.vn/an-ninh-quoc-gia/thong-tu-68-2025-tt-bqp-sua-doi-bo-sung-quy-dinh-tuyen-chon-cong-dan-nhap-ngu-404897-d1.html", "note": "Điểm c khoản 3 Điều 4 TT 148/2018 sau sửa đổi" },
+    { "id": "TT105-D4", "title": "Tiêu chuẩn sức khỏe gọi nhập ngũ", "documentNumber": "105/2023/TT-BQP", "issuedDate": "2023-12-06", "effectiveDate": "2024-01-20", "url": "", "note": "Điều 4" },
+    { "id": "QD3192-BYT", "title": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp", "documentNumber": "3192/QĐ-BYT", "issuedDate": "2010-08-31", "effectiveDate": "2010-08-31", "url": "", "note": "Trích qua chú dẫn Số 99, 100 TT 105/2023" },
+    { "id": "QTPL-DX", "title": "Đề xuất của Cố vấn y khoa đã được PM duyệt", "documentNumber": "Quy tắc phân loại PrimeFit, bản 1.0", "issuedDate": "2026-12-17", "effectiveDate": "2026-12-17", "url": "", "note": "Quy tắc sản phẩm, hiển thị nhãn chờ xác minh khi verified = false" }
+  ],
+  "disclaimer": {
+    "version": 1,
+    "full": "Kết quả xếp loại trong PrimeFit chỉ mang tính tham khảo, được tính tự động từ số liệu bạn nhập dựa trên các ngưỡng trích từ Thông tư 105/2023/TT-BQP và các hướng dẫn y khoa công khai. Ứng dụng không chẩn đoán bệnh, không thay thế việc khám sức khỏe của bác sĩ hay kết luận của Hội đồng khám sức khỏe. Độ chính xác phụ thuộc vào cách đo và thiết bị đo. Nếu bạn có triệu chứng bất thường hoặc chỉ số vượt ngưỡng nhiều lần, hãy đến cơ sở y tế để được khám và tư vấn.",
+    "short": "Kết quả chỉ để tham khảo, không thay thế khám sức khỏe của bác sĩ và Hội đồng khám sức khỏe."
+  },
+  "scoreLabels": { "1": "Rất tốt", "2": "Tốt", "3": "Khá", "4": "Trung bình", "5": "Kém", "6": "Rất kém" },
+  "sheetSections": [
+    { "id": "THE-LUC", "name": "Thể lực", "order": 1, "appliesTo": "both", "hasAppScore": true, "mergeRule": "max" },
+    { "id": "MAT", "name": "Mắt", "order": 2, "appliesTo": "both", "hasAppScore": true, "mergeRule": "max" },
+    { "id": "TMH", "name": "Tai – Mũi – Họng", "order": 3, "appliesTo": "both", "hasAppScore": false, "mergeRule": "max" },
+    { "id": "RHM", "name": "Răng – Hàm – Mặt", "order": 4, "appliesTo": "both", "hasAppScore": false, "mergeRule": "max" },
+    { "id": "NOI-KHOA", "name": "Nội khoa", "order": 5, "appliesTo": "both", "hasAppScore": true, "mergeRule": "max" },
+    { "id": "THAN-KINH", "name": "Thần kinh", "order": 6, "appliesTo": "both", "hasAppScore": false, "mergeRule": "max" },
+    { "id": "TAM-THAN", "name": "Tâm thần", "order": 7, "appliesTo": "both", "hasAppScore": false, "mergeRule": "max" },
+    { "id": "NGOAIKHOA", "name": "Ngoại khoa", "order": 8, "appliesTo": "both", "hasAppScore": false, "mergeRule": "max" },
+    { "id": "DA-LIEU", "name": "Da liễu", "order": 9, "appliesTo": "both", "hasAppScore": false, "mergeRule": "max" },
+    { "id": "SAN-PHU-KHOA", "name": "Sản phụ khoa", "order": 10, "appliesTo": "female", "hasAppScore": false, "mergeRule": "max" }
+  ],
+  "criteria": [
+    {
+      "id": "TL-CAO",
+      "sheetSection": "THE-LUC",
+      "prefillLatest": true,
+      "name": "Chiều cao đứng",
+      "unit": "cm",
+      "appliesTo": "both",
+      "inputMode": "measured",
+      "scoringMethod": "bands",
+      "aggregation": { "type": "latest" },
+      "maxDataAge": { "value": 12, "unit": "month", "byAge": [ { "ageBelow": 21, "value": 6, "unit": "month" } ] },
+      "combineRule": "max",
+      "improvement": "none",
+      "adviceKeys": { "low": "advice.height" },
+      "explanationKey": "explain.height",
+      "trend": { "stableDelta": "1", "stableLogic": "and", "windowDays": 7, "minSessionsPerWindow": 2, "sourceRef": "QTPL-DX", "verified": false,
+        "warnings": [ { "type": "dropAtLeast", "value": "2", "messageKey": "trend.height.drop", "sourceRef": "QTPL-DX", "verified": false } ] },
+      "components": [
+        {
+          "id": "value",
+          "input": true,
+          "rounding": "halfUpInteger",
+          "maxInputDecimals": 2,
+          "validRange": { "hardMin": "100", "hardMax": "250", "softMin": "140", "softMax": "210", "step": "0.01" },
+          "bandSets": [
+            {
+              "appliesTo": "male",
+              "bands": [
+                { "min": null, "minInclusive": false, "max": "152", "maxInclusive": true, "score": 6, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "153", "minInclusive": true, "max": "154", "maxInclusive": true, "score": 5, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "155", "minInclusive": true, "max": "156", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "157", "minInclusive": true, "max": "159", "maxInclusive": true, "score": 3, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "160", "minInclusive": true, "max": "162", "maxInclusive": true, "score": 2, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "163", "minInclusive": true, "max": null, "maxInclusive": false, "score": 1, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true }
+              ]
+            },
+            {
+              "appliesTo": "female",
+              "bands": [
+                { "min": null, "minInclusive": false, "max": "146", "maxInclusive": true, "score": 6, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "147", "minInclusive": true, "max": "147", "maxInclusive": true, "score": 5, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "148", "minInclusive": true, "max": "149", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "150", "minInclusive": true, "max": "151", "maxInclusive": true, "score": 3, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "152", "minInclusive": true, "max": "153", "maxInclusive": true, "score": 2, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "154", "minInclusive": true, "max": null, "maxInclusive": false, "score": 1, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true }
+              ]
+            }
+          ]
+        }
+      ],
+      "safetyAlerts": []
+    },
+    {
+      "id": "TL-NANG",
+      "sheetSection": "THE-LUC",
+      "name": "Cân nặng",
+      "unit": "kg",
+      "appliesTo": "both",
+      "inputMode": "measured",
+      "scoringMethod": "bands",
+      "aggregation": { "type": "latest" },
+      "maxDataAge": { "value": 30, "unit": "day" },
+      "combineRule": "max",
+      "improvement": "increase",
+      "adviceKeys": { "low": "advice.underweight" },
+      "explanationKey": "explain.weight",
+      "trend": { "stableDelta": "1", "stableDeltaPercent": "1.5", "stableLogic": "and", "windowDays": 7, "minSessionsPerWindow": 2, "sourceRef": "QTPL-DX", "verified": false,
+        "warnings": [ { "type": "dropPercentOverMonths", "percent": "5", "months": 6, "messageKey": "trend.weight.drop", "sourceRef": "QTPL-DX", "verified": false } ] },
+      "components": [
+        {
+          "id": "value",
+          "input": true,
+          "rounding": "halfUpInteger",
+          "maxInputDecimals": 2,
+          "validRange": { "hardMin": "25", "hardMax": "300", "softMin": "35", "softMax": "150", "step": "0.01" },
+          "bandSets": [
+            {
+              "appliesTo": "male",
+              "bands": [
+                { "min": null, "minInclusive": false, "max": "39", "maxInclusive": true, "score": 6, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "40", "minInclusive": true, "max": "40", "maxInclusive": true, "score": 5, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "41", "minInclusive": true, "max": "42", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "43", "minInclusive": true, "max": "46", "maxInclusive": true, "score": 3, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "47", "minInclusive": true, "max": "50", "maxInclusive": true, "score": 2, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "51", "minInclusive": true, "max": null, "maxInclusive": false, "score": 1, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true }
+              ]
+            },
+            {
+              "appliesTo": "female",
+              "bands": [
+                { "min": null, "minInclusive": false, "max": "37", "maxInclusive": true, "score": 6, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "38", "minInclusive": true, "max": "39", "maxInclusive": true, "score": 5, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "40", "minInclusive": true, "max": "41", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "42", "minInclusive": true, "max": "43", "maxInclusive": true, "score": 3, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "44", "minInclusive": true, "max": "47", "maxInclusive": true, "score": 2, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "48", "minInclusive": true, "max": null, "maxInclusive": false, "score": 1, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true }
+              ]
+            }
+          ]
+        }
+      ],
+      "safetyAlerts": []
+    },
+    {
+      "id": "TL-NGUC",
+      "sheetSection": "THE-LUC",
+      "name": "Vòng ngực trung bình",
+      "unit": "cm",
+      "appliesTo": "male",
+      "inputMode": "measured",
+      "scoringMethod": "bands",
+      "aggregation": { "type": "latest" },
+      "maxDataAge": { "value": 30, "unit": "day" },
+      "combineRule": "max",
+      "derive": { "type": "mean", "of": [ "inhale", "exhale" ], "into": "value" },
+      "improvement": "increase",
+      "adviceKeys": { "low": "advice.chest" },
+      "explanationKey": "explain.chest",
+      "inputConstraints": [ { "type": "greaterOrEqual", "left": "inhale", "right": "exhale", "level": "block", "scope": "value", "messageKey": "input.chest.exhaleAboveInhale" } ],
+      "trend": { "stableDelta": "1", "stableLogic": "and", "windowDays": 7, "minSessionsPerWindow": 2, "sourceRef": "QTPL-DX", "verified": false, "warnings": [] },
+      "components": [
+        { "id": "inhale", "name": "Hít vào", "input": true, "rounding": "none", "maxInputDecimals": 2,
+          "validRange": { "hardMin": "50", "hardMax": "200", "softMin": "65", "softMax": "130", "step": "0.01" } },
+        { "id": "exhale", "name": "Thở ra", "input": true, "rounding": "none", "maxInputDecimals": 2,
+          "validRange": { "hardMin": "50", "hardMax": "200", "softMin": "65", "softMax": "130", "step": "0.01" } },
+        {
+          "id": "value",
+          "input": false,
+          "rounding": "halfUpInteger",
+          "maxInputDecimals": 2,
+          "validRange": { "step": "0.01" },
+          "bandSets": [
+            {
+              "appliesTo": "male",
+              "bands": [
+                { "min": null, "minInclusive": false, "max": "70", "maxInclusive": true, "score": 6, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "71", "minInclusive": true, "max": "72", "maxInclusive": true, "score": 5, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "73", "minInclusive": true, "max": "74", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "75", "minInclusive": true, "max": "77", "maxInclusive": true, "score": 3, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "78", "minInclusive": true, "max": "80", "maxInclusive": true, "score": 2, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "81", "minInclusive": true, "max": null, "maxInclusive": false, "score": 1, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true }
+              ]
+            }
+          ]
+        }
+      ],
+      "safetyAlerts": []
+    },
+    {
+      "id": "TL-BMI",
+      "sheetSection": "THE-LUC",
+      "name": "Chỉ số khối cơ thể (BMI)",
+      "unit": "kg/m²",
+      "appliesTo": "both",
+      "inputMode": "computed",
+      "scoringMethod": "bands",
+      "formula": { "type": "bmi", "height": "TL-CAO", "weight": "TL-NANG" },
+      "aggregation": { "type": "latest" },
+      "combineRule": "max",
+      "improvement": "towardScore1",
+      "adviceKeys": { "low": "advice.underweight", "high": "advice.overweight" },
+      "explanationKey": "explain.bmi",
+      "trend": { "stableDelta": "0.3", "stableLogic": "and", "windowDays": 7, "minSessionsPerWindow": 2, "sourceRef": "QTPL-DX", "verified": false,
+        "warnings": [ { "type": "categoryChange", "messageKey": "trend.bmi.category", "sourceRef": "QTPL-DX", "verified": false } ] },
+      "components": [
+        {
+          "id": "value",
+          "input": false,
+          "rounding": "halfUpOneDecimal",
+          "maxInputDecimals": 1,
+          "validRange": { "softMin": "14", "softMax": "50", "step": "0.1" },
+          "bandSets": [
+            {
+              "appliesTo": "both",
+              "bands": [
+                { "min": null, "minInclusive": false, "max": "18.4", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "18.5", "minInclusive": true, "max": "24.9", "maxInclusive": true, "score": 1, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "25.0", "minInclusive": true, "max": "26.9", "maxInclusive": true, "score": 2, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "27.0", "minInclusive": true, "max": "29.9", "maxInclusive": true, "score": 3, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "30.0", "minInclusive": true, "max": "34.9", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "35.0", "minInclusive": true, "max": "39.9", "maxInclusive": true, "score": 5, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true },
+                { "min": "40.0", "minInclusive": true, "max": null, "maxInclusive": false, "score": 6, "needsDoctor": false, "sourceRef": "TT105-PL1-MucI", "verified": true }
+              ]
+            }
+          ]
+        }
+      ],
+      "safetyAlerts": []
+    },
+    {
+      "id": "HA",
+      "sheetSection": "NOI-KHOA",
+      "name": "Huyết áp khi nghỉ",
+      "unit": "mmHg",
+      "appliesTo": "both",
+      "inputMode": "measured",
+      "scoringMethod": "bands",
+      "aggregation": { "type": "sessionWindow", "readingWindowDays": 7, "minReadings": 2, "maxReadingDeviation": 10 },
+      "combineRule": "max",
+      "improvement": "towardScore1",
+      "adviceKeys": { "low": "advice.bp.low", "high": "advice.bp.high" },
+      "explanationKey": "explain.bp",
+      "inputConstraints": [ { "type": "greaterThan", "left": "systolic", "right": "diastolic", "level": "block", "scope": "eachReading", "messageKey": "input.bp.diastolicNotBelowSystolic" } ],
+      "trend": { "stableLogic": "and", "componentDeltas": { "systolic": "5", "diastolic": "5" }, "windowDays": 7, "minSessionsPerWindow": 2, "sourceRef": "QTPL-DX", "verified": false,
+        "warnings": [
+          { "type": "riseAtLeast", "component": "systolic", "value": "10", "sustainedWindows": 1, "messageKey": "trend.bp.rise", "sourceRef": "QTPL-DX", "verified": false },
+          { "type": "averageAtLeast", "logic": "or", "conditions": [ { "component": "systolic", "op": ">=", "value": "140" }, { "component": "diastolic", "op": ">=", "value": "90" } ], "messageKey": "trend.bp.high", "sourceRef": "QTPL-DX", "verified": false }
+        ] },
+      "components": [
+        {
+          "id": "systolic",
+          "name": "Tâm thu",
+          "readingField": "systolic",
+          "input": true,
+          "rounding": "halfUpInteger",
+          "maxInputDecimals": 0,
+          "validRange": { "hardMin": "60", "hardMax": "280", "softMin": "85", "softMax": "179", "step": "1" },
+          "bandSets": [
+            {
+              "appliesTo": "both",
+              "bands": [
+                { "min": null, "minInclusive": false, "max": "89", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true },
+                { "min": "90", "minInclusive": true, "max": "99", "maxInclusive": true, "score": 3, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true },
+                { "min": "100", "minInclusive": true, "max": "109", "maxInclusive": true, "score": 2, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true },
+                { "min": "110", "minInclusive": true, "max": "120", "maxInclusive": true, "score": 1, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true },
+                { "min": "121", "minInclusive": true, "max": "130", "maxInclusive": true, "score": 2, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true },
+                { "min": "131", "minInclusive": true, "max": "139", "maxInclusive": true, "score": 3, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true },
+                { "min": "140", "minInclusive": true, "max": "149", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true },
+                { "min": "150", "minInclusive": true, "max": "159", "maxInclusive": true, "score": 5, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true },
+                { "min": "160", "minInclusive": true, "max": null, "maxInclusive": false, "score": 6, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "diastolic",
+          "name": "Tâm trương",
+          "readingField": "diastolic",
+          "input": true,
+          "rounding": "halfUpInteger",
+          "maxInputDecimals": 0,
+          "validRange": { "hardMin": "30", "hardMax": "180", "softMin": "50", "softMax": "109", "step": "1" },
+          "bandSets": [
+            {
+              "appliesTo": "both",
+              "bands": [
+                { "min": null, "minInclusive": false, "max": "80", "maxInclusive": true, "score": 1, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true },
+                { "min": "81", "minInclusive": true, "max": "85", "maxInclusive": true, "score": 2, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true },
+                { "min": "86", "minInclusive": true, "max": "89", "maxInclusive": true, "score": 3, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true },
+                { "min": "90", "minInclusive": true, "max": "99", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true },
+                { "min": "100", "minInclusive": true, "max": null, "maxInclusive": false, "score": 5, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-99", "verified": true }
+              ]
+            }
+          ]
+        }
+      ],
+      "safetyAlerts": [
+        {
+          "id": "HA-KHAN",
+          "level": "urgent",
+          "evaluateOn": "eachReading",
+          "logic": "or",
+          "conditions": [
+            { "component": "systolic", "op": ">=", "value": "180" },
+            { "component": "diastolic", "op": ">=", "value": "110" }
+          ],
+          "messageKey": "alert.bp.urgent",
+          "sourceRef": "QD3192-BYT"
+        }
+      ]
+    },
+    {
+      "id": "MACH",
+      "sheetSection": "NOI-KHOA",
+      "name": "Mạch khi nghỉ",
+      "unit": "lần/phút",
+      "appliesTo": "both",
+      "inputMode": "measured",
+      "scoringMethod": "bands",
+      "aggregation": { "type": "sessionWindow", "readingWindowDays": 7, "minReadings": 2, "maxReadingDeviation": 10 },
+      "combineRule": "max",
+      "improvement": "towardScore1",
+      "adviceKeys": { "low": "advice.pulse.slow", "high": "advice.pulse.fast" },
+      "explanationKey": "explain.pulse",
+      "trend": { "stableDelta": "5", "stableLogic": "and", "windowDays": 7, "minSessionsPerWindow": 2, "sourceRef": "QTPL-DX", "verified": false,
+        "warnings": [
+          { "type": "riseAtLeast", "component": "pulse", "value": "10", "sustainedWindows": 1, "messageKey": "trend.pulse.rise", "sourceRef": "QTPL-DX", "verified": false },
+          { "type": "averageAtLeast", "logic": "or", "conditions": [ { "component": "pulse", "op": ">=", "value": "90" } ], "messageKey": "trend.pulse.high", "sourceRef": "QTPL-DX", "verified": false }
+        ] },
+      "components": [
+        {
+          "id": "pulse",
+          "name": "Mạch",
+          "readingField": "pulse",
+          "input": true,
+          "rounding": "halfUpInteger",
+          "maxInputDecimals": 0,
+          "validRange": { "hardMin": "25", "hardMax": "250", "softMin": "40", "softMax": "130", "step": "1" },
+          "bandSets": [
+            {
+              "appliesTo": "both",
+              "bands": [
+                { "min": null, "minInclusive": false, "max": "49", "maxInclusive": true, "scoreRange": [5, 6], "provisionalScore": 6, "needsDoctor": true, "sourceRef": "TT105-PL1-MucII-101", "verified": false, "labelKey": "pulse.cardio" },
+                { "min": "50", "minInclusive": true, "max": "54", "maxInclusive": true, "scoreRange": [3, 4], "provisionalScore": 4, "needsDoctor": true, "sourceRef": "TT105-PL1-MucII-101", "verified": false, "labelKey": "pulse.lian" },
+                { "min": "55", "minInclusive": true, "max": "56", "maxInclusive": true, "score": 3, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-101", "verified": true },
+                { "min": "57", "minInclusive": true, "max": "59", "maxInclusive": true, "score": 2, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-101", "verified": true },
+                { "min": "60", "minInclusive": true, "max": "80", "maxInclusive": true, "score": 1, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-101", "verified": true },
+                { "min": "81", "minInclusive": true, "max": "85", "maxInclusive": true, "score": 2, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-101", "verified": true },
+                { "min": "86", "minInclusive": true, "max": "90", "maxInclusive": true, "score": 3, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-101", "verified": true },
+                { "min": "91", "minInclusive": true, "max": "99", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-101", "verified": true },
+                { "min": "100", "minInclusive": true, "max": null, "maxInclusive": false, "scoreRange": [5, 6], "provisionalScore": 6, "needsDoctor": true, "sourceRef": "TT105-PL1-MucII-101", "verified": false, "labelKey": "pulse.cardio" }
+              ]
+            }
+          ]
+        }
+      ],
+      "safetyAlerts": [
+        {
+          "id": "MACH-NEN-KHAM",
+          "level": "seeDoctor",
+          "evaluateOn": "eachReading",
+          "logic": "or",
+          "conditions": [
+            { "component": "pulse", "op": "<", "value": "40" },
+            { "component": "pulse", "op": ">=", "value": "120" }
+          ],
+          "messageKey": "alert.pulse.seeDoctor",
+          "sourceRef": "QTPL-DX"
+        }
+      ]
+    },
+    {
+      "id": "MAT-TL",
+      "sheetSection": "MAT",
+      "name": "Thị lực",
+      "unit": "/10",
+      "appliesTo": "both",
+      "inputMode": "fromExamSheet",
+      "scoringMethod": "vision",
+      "aggregation": { "type": "latest" },
+      "maxDataAge": { "value": 12, "unit": "month" },
+      "combineRule": "max",
+      "improvement": "examOnly",
+      "adviceKeys": { "high": "advice.vision" },
+      "explanationKey": "explain.vision",
+      "visionRules": { "perEyeCap": "10", "correctedVisionThreshold": "19", "sourceRef": "TT106-2025-D1K8" },
+      "modifiers": [
+        { "id": "correctedVision", "add": 1, "maxScore": 6, "provisional": true, "sourceRef": "TT105-PL1-MucII-1", "verified": false },
+        { "id": "refractiveSurgery", "add": 1, "maxScore": 6, "provisional": false, "sourceRef": "TT105-PL1-MucII-2-3", "verified": true }
+      ],
+      "components": [
+        { "id": "right", "name": "Mắt phải", "input": true, "rounding": "none", "maxInputDecimals": 0, "allowsBelowOneTenth": true,
+          "validRange": { "hardMin": "1", "hardMax": "20", "step": "1" },
+          "scoringDomain": { "min": "0", "max": "10" },
+          "bandSets": [ { "appliesTo": "both", "bands": [
+            { "min": "0", "minInclusive": true, "max": "0", "maxInclusive": true, "score": 6, "needsDoctor": true, "sourceRef": "QTPL-DX", "verified": false },
+            { "min": "1", "minInclusive": true, "max": "5", "maxInclusive": true, "score": 6, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-1", "verified": true },
+            { "min": "6", "minInclusive": true, "max": "7", "maxInclusive": true, "score": 5, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-1", "verified": true },
+            { "min": "8", "minInclusive": true, "max": "8", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-1", "verified": true },
+            { "min": "9", "minInclusive": true, "max": "9", "maxInclusive": true, "score": 3, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-1", "verified": true },
+            { "min": "10", "minInclusive": true, "max": "10", "maxInclusive": true, "score": 1, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-1", "verified": true }
+          ] } ] },
+        { "id": "left", "name": "Mắt trái", "input": true, "rounding": "none", "maxInputDecimals": 0, "allowsBelowOneTenth": true,
+          "validRange": { "hardMin": "1", "hardMax": "20", "step": "1" }, "bandSets": [] },
+        { "id": "rightCorrected", "name": "Mắt phải sau chỉnh kính", "input": true, "rounding": "none", "maxInputDecimals": 0, "allowsBelowOneTenth": true,
+          "validRange": { "hardMin": "1", "hardMax": "20", "step": "1" }, "bandSets": [] },
+        { "id": "leftCorrected", "name": "Mắt trái sau chỉnh kính", "input": true, "rounding": "none", "maxInputDecimals": 0, "allowsBelowOneTenth": true,
+          "validRange": { "hardMin": "1", "hardMax": "20", "step": "1" }, "bandSets": [] },
+        { "id": "total", "name": "Tổng hai mắt", "input": false, "rounding": "none", "maxInputDecimals": 0,
+          "scoringDomain": { "min": "0", "max": "20" },
+          "bandSets": [ { "appliesTo": "both", "bands": [
+            { "min": "0", "minInclusive": true, "max": "5", "maxInclusive": true, "score": 6, "needsDoctor": true, "sourceRef": "QTPL-DX", "verified": false },
+            { "min": "6", "minInclusive": true, "max": "12", "maxInclusive": true, "score": 6, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-1", "verified": true },
+            { "min": "13", "minInclusive": true, "max": "15", "maxInclusive": true, "score": 5, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-1", "verified": true },
+            { "min": "16", "minInclusive": true, "max": "16", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-1", "verified": true },
+            { "min": "17", "minInclusive": true, "max": "17", "maxInclusive": true, "score": 3, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-1", "verified": true },
+            { "min": "18", "minInclusive": true, "max": "18", "maxInclusive": true, "score": 2, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-1", "verified": true },
+            { "min": "19", "minInclusive": true, "max": "20", "maxInclusive": true, "score": 1, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-1", "verified": true }
+          ] } ] }
+      ],
+      "safetyAlerts": []
+    },
+    {
+      "id": "MAT-KX",
+      "sheetSection": "MAT",
+      "name": "Độ cận/viễn",
+      "unit": "D",
+      "appliesTo": "both",
+      "inputMode": "fromExamSheet",
+      "scoringMethod": "refraction",
+      "aggregation": { "type": "latest" },
+      "maxDataAge": { "value": 12, "unit": "month" },
+      "combineRule": "max",
+      "improvement": "examOnly",
+      "adviceKeys": { "high": "advice.vision" },
+      "explanationKey": "explain.refraction",
+      "components": [
+        { "id": "right", "name": "Mắt phải", "input": true, "rounding": "none", "maxInputDecimals": 2,
+          "validRange": { "hardMin": "-30", "hardMax": "20", "softMin": "-10", "softMax": "8", "step": "0.25", "enforceStep": true, "signFromChoice": { "myopia": -1, "hyperopia": 1 } },
+          "bandSets": [ { "appliesTo": "both", "bands": [
+            { "min": null, "minInclusive": false, "max": "-5.0", "maxInclusive": true, "score": 6, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-2-3", "verified": true },
+            { "min": "-4.75", "minInclusive": true, "max": "-4.0", "maxInclusive": true, "score": 5, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-2-3", "verified": true },
+            { "min": "-3.75", "minInclusive": true, "max": "-3.0", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-2-3", "verified": true },
+            { "min": "-2.75", "minInclusive": true, "max": "-0.25", "maxInclusive": true, "deferToVision": true, "visionBasis": "corrected", "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-2-3", "verified": false },
+            { "min": "0", "minInclusive": true, "max": "0", "maxInclusive": true, "deferToVision": true, "visionBasis": "asVision", "needsDoctor": false, "sourceRef": "QTPL-DX", "verified": false },
+            { "min": "0.25", "minInclusive": true, "max": "1.25", "maxInclusive": true, "deferToVision": true, "visionBasis": "uncorrected", "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-2-3", "verified": false },
+            { "min": "1.5", "minInclusive": true, "max": "2.75", "maxInclusive": true, "score": 4, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-2-3", "verified": true },
+            { "min": "3.0", "minInclusive": true, "max": "3.75", "maxInclusive": true, "score": 5, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-2-3", "verified": true },
+            { "min": "4.0", "minInclusive": true, "max": "4.75", "maxInclusive": true, "score": 6, "needsDoctor": false, "sourceRef": "TT105-PL1-MucII-2-3", "verified": true },
+            { "min": "5.0", "minInclusive": true, "max": null, "maxInclusive": false, "score": 6, "needsDoctor": true, "sourceRef": "QTPL-DX", "verified": false }
+          ] } ] },
+        { "id": "left", "name": "Mắt trái", "input": true, "rounding": "none", "maxInputDecimals": 2,
+          "validRange": { "hardMin": "-30", "hardMax": "20", "softMin": "-10", "softMax": "8", "step": "0.25", "enforceStep": true, "signFromChoice": { "myopia": -1, "hyperopia": 1 } },
+          "bandsFrom": "right" }
+      ],
+      "safetyAlerts": []
+    }
+  ],
+  "classification": {
+    "rule": "maxScore",
+    "tieRule": { "temporaryIfAny": true, "needsDoctorIfAny": true },
+    "minimumCoreSections": [ "THE-LUC", "MAT", "NOI-KHOA" ],
+    "examSheetMaxAge": { "value": 12, "unit": "month" },
+    "profileAgeLimits": { "min": 16, "max": 100 },
+    "eligibility": { "nvqs": [ 1, 2, 3 ], "ageRange": [ 18, 27 ], "sourceRef": "TT105-D4" }
+  },
+  "recruitmentNotes": [
+    { "id": "RN-BMI", "criterion": "TL-BMI", "scope": "value", "logic": "or",
+      "conditions": [ { "component": "value", "op": "<", "value": "18.0" }, { "component": "value", "op": ">", "value": "29.9" } ],
+      "noteType": "notCalled", "messageKey": "note.bmi", "sourceRef": "TT68-2025-D1K1", "verified": true },
+    { "id": "RN-CAN", "criterion": "MAT-KX", "scope": "anyEye", "logic": "or",
+      "conditions": [ { "component": "right", "op": "<", "value": "-1.5" }, { "component": "left", "op": "<", "value": "-1.5" } ],
+      "noteType": "notCalled", "messageKey": "note.myopia", "sourceRef": "TT68-2025-D1K1", "verified": true },
+    { "id": "RN-CAN-BIEN", "criterion": "MAT-KX", "scope": "anyEye", "logic": "or",
+      "conditions": [ { "component": "right", "op": "==", "value": "-1.5" }, { "component": "left", "op": "==", "value": "-1.5" } ],
+      "noteType": "needsBoard", "messageKey": "note.myopiaBoundary", "sourceRef": "TT68-2025-D1K1", "verified": false },
+    { "id": "RN-VIEN", "criterion": "MAT-KX", "scope": "anyEye", "logic": "or",
+      "conditions": [ { "component": "right", "op": ">", "value": "0" }, { "component": "left", "op": ">", "value": "0" } ],
+      "noteType": "notCalled", "messageKey": "note.hyperopia", "sourceRef": "TT68-2025-D1K1", "verified": true }
+  ],
+  "advanced": {
+    "bmiAsia": { "criterion": "TL-BMI", "sourceRef": "QTPL-DX", "bands": [
+      { "label": "Thiếu cân", "min": null, "minInclusive": false, "max": "18.4", "maxInclusive": true, "verified": true },
+      { "label": "Bình thường", "min": "18.5", "minInclusive": true, "max": "22.9", "maxInclusive": true, "verified": true },
+      { "label": "Thừa cân (nguy cơ)", "min": "23.0", "minInclusive": true, "max": "24.9", "maxInclusive": true, "verified": true },
+      { "label": "Béo phì độ I", "min": "25.0", "minInclusive": true, "max": "29.9", "maxInclusive": true, "verified": false },
+      { "label": "Béo phì độ II", "min": "30.0", "minInclusive": true, "max": null, "maxInclusive": false, "verified": false }
+    ] },
+    "bloodPressure": {
+      "criterion": "HA",
+      "scale": "byt3192",
+      "sourceRef": "QD3192-BYT",
+      "levels": [
+        { "id": "optimal", "order": 1, "label": "Tối ưu" },
+        { "id": "normal", "order": 2, "label": "Bình thường" },
+        { "id": "prehypertension", "order": 3, "label": "Tiền tăng huyết áp" },
+        { "id": "grade1", "order": 4, "label": "Tăng huyết áp độ 1" },
+        { "id": "grade2", "order": 5, "label": "Tăng huyết áp độ 2" },
+        { "id": "grade3", "order": 6, "label": "Tăng huyết áp độ 3" }
+      ],
+      "componentBands": {
+        "systolic": [
+          { "level": "optimal", "min": null, "minInclusive": false, "max": "119", "maxInclusive": true },
+          { "level": "normal", "min": "120", "minInclusive": true, "max": "129", "maxInclusive": true },
+          { "level": "prehypertension", "min": "130", "minInclusive": true, "max": "139", "maxInclusive": true },
+          { "level": "grade1", "min": "140", "minInclusive": true, "max": "159", "maxInclusive": true },
+          { "level": "grade2", "min": "160", "minInclusive": true, "max": "179", "maxInclusive": true },
+          { "level": "grade3", "min": "180", "minInclusive": true, "max": null, "maxInclusive": false }
+        ],
+        "diastolic": [
+          { "level": "optimal", "min": null, "minInclusive": false, "max": "79", "maxInclusive": true },
+          { "level": "normal", "min": "80", "minInclusive": true, "max": "84", "maxInclusive": true },
+          { "level": "prehypertension", "min": "85", "minInclusive": true, "max": "89", "maxInclusive": true },
+          { "level": "grade1", "min": "90", "minInclusive": true, "max": "99", "maxInclusive": true },
+          { "level": "grade2", "min": "100", "minInclusive": true, "max": "109", "maxInclusive": true },
+          { "level": "grade3", "min": "110", "minInclusive": true, "max": null, "maxInclusive": false }
+        ]
+      },
+      "combine": "higherLevel",
+      "subLabels": [
+        { "id": "isolatedSystolic", "label": "tâm thu đơn độc", "logic": "and", "isSubLabel": true,
+          "conditions": [ { "component": "systolic", "op": ">=", "value": "140" }, { "component": "diastolic", "op": "<", "value": "90" } ],
+          "verified": true }
+      ],
+      "lowLabel": { "label": "Huyết áp thấp", "logic": "or", "replacesLevel": "optimal",
+        "conditions": [ { "component": "systolic", "op": "<", "value": "90" }, { "component": "diastolic", "op": "<", "value": "60" } ],
+        "sourceRef": "QTPL-DX", "verified": false }
+    },
+    "restingHeartRate": { "criterion": "MACH", "sourceRef": "QTPL-DX", "bands": [
+      { "label": "Thấp hơn mức thường gặp", "min": null, "minInclusive": false, "max": "59", "maxInclusive": true, "verified": false },
+      { "label": "Bình thường người lớn", "min": "60", "minInclusive": true, "max": "100", "maxInclusive": true, "verified": false },
+      { "label": "Cao hơn mức thường gặp", "min": "101", "minInclusive": true, "max": null, "maxInclusive": false, "verified": false }
+    ] }
+  },
+  "advice": [
+    { "key": "advice.height", "text": "Chiều cao không thay đổi được ở người trưởng thành. Hãy đo đúng tư thế: chân đất, gót – mông – vai chạm tường.", "seeDoctorWhen": "Không cần, trừ khi người dưới 18 tuổi chậm lớn.", "severity": "info", "targetRule": "none" },
+    { "key": "advice.underweight", "text": "Ăn đủ bữa, tăng đạm và năng lượng từ thực phẩm tự nhiên, tập sức mạnh 2–3 buổi/tuần, ngủ đủ.", "seeDoctorWhen": "Sụt cân không rõ lý do, ăn kém kéo dài.", "severity": "info", "targetRule": "nearestBetterBand" },
+    { "key": "advice.overweight", "text": "Giảm đồ ngọt, đồ chiên; tăng rau; vận động từ 150 phút/tuần mức vừa; giảm cân từ từ.", "seeDoctorWhen": "BMI từ 30 trở lên, hoặc kèm huyết áp cao, đường huyết cao.", "severity": "info", "targetRule": "nearestBetterBand" },
+    { "key": "advice.bp.high", "text": "Giảm muối, hạn chế rượu bia, không hút thuốc, vận động đều, ngủ đủ; đo đúng quy trình nhiều buổi.", "seeDoctorWhen": "Trung bình từ 140/90 trở lên nhiều buổi, hoặc có đau đầu, đau ngực, khó thở.", "severity": "warn", "targetRule": "nearestBetterBand" },
+    { "key": "advice.bp.low", "text": "Uống đủ nước, đứng dậy từ từ, ăn đủ bữa.", "seeDoctorWhen": "Có chóng mặt, ngất.", "severity": "info", "targetRule": "nearestBetterBand" },
+    { "key": "advice.pulse.fast", "text": "Nghỉ đủ trước khi đo, hạn chế cà phê/nước tăng lực trước khi đo, tập aerobic đều.", "seeDoctorWhen": "Thường xuyên từ 90 trở lên, hồi hộp, đánh trống ngực.", "severity": "warn", "targetRule": "nearestBetterBand" },
+    { "key": "advice.pulse.slow", "text": "Người tập thể thao có thể bình thường.", "seeDoctorWhen": "Kèm mệt, chóng mặt, ngất.", "severity": "info", "targetRule": "nearestBetterBand" },
+    { "key": "advice.chest", "text": "Tập bơi, tập thể lực phần thân trên, tập thở; đo đúng cách: lấy trung bình số đo lúc hít vào hết sức và thở ra hết sức.", "seeDoctorWhen": "Không cần.", "severity": "info", "targetRule": "nearestBetterBand" },
+    { "key": "advice.vision", "text": "Khám mắt, đeo kính đúng độ, áp dụng quy tắc 20-20-20 khi dùng màn hình, đủ ánh sáng.", "seeDoctorWhen": "Luôn nên khám chuyên khoa mắt để đo khúc xạ.", "severity": "info", "targetRule": "none" }
+  ],
+  "messages": {
+    "input.bp.diastolicNotBelowSystolic": "Huyết áp tâm trương phải nhỏ hơn tâm thu. Hãy kiểm tra lại số đo.",
+    "input.chest.exhaleAboveInhale": "Số đo lúc thở ra không được lớn hơn lúc hít vào. Hãy kiểm tra lại số đo.",
+    "alert.bp.urgent": "Huyết áp của bạn đang ở mức rất cao. Hãy ngồi nghỉ 5 phút rồi đo lại. Nếu vẫn từ 180/110 trở lên, hãy đến cơ sở y tế ngay. Nếu kèm đau đầu dữ dội, đau ngực, khó thở, yếu hoặc tê nửa người, nói khó, nhìn mờ, lú lẫn: gọi cấp cứu 115 ngay. Không tự ý dùng thêm thuốc hạ huyết áp.",
+    "alert.pulse.seeDoctor": "Nhịp tim lúc nghỉ của bạn bất thường. Hãy nghỉ 5 phút rồi đo lại. Nếu vẫn như vậy, hoặc kèm chóng mặt, ngất, đau ngực, khó thở, hãy đi khám sớm.",
+    "pulse.lian": "3–4, cần bác sĩ làm nghiệm pháp Lian",
+    "pulse.cardio": "5–6, cần khám tim mạch",
+    "explain.height": "Chiều cao đứng được chấm theo bảng thể lực của Thông tư 105/2023/TT-BQP.",
+    "explain.weight": "Cân nặng được chấm theo bảng thể lực của Thông tư 105/2023/TT-BQP.",
+    "explain.chest": "Vòng ngực là trung bình số đo lúc hít vào hết sức và thở ra hết sức, chấm theo bảng thể lực của Thông tư 105/2023/TT-BQP.",
+    "trend.weight.drop": "Cân nặng giảm từ {percent}% so với khoảng {months} tháng trước. Nếu bạn không chủ động giảm cân, hãy gặp bác sĩ.",
+    "explain.bmi": "BMI tính từ chiều cao và cân nặng đã làm tròn, làm tròn đến 1 chữ số thập phân.",
+    "explain.bp": "Điểm huyết áp là mức cao hơn giữa điểm tâm thu và điểm tâm trương, tính trên trung bình các buổi đo trong {windowDays} ngày.",
+    "explain.pulse": "Mạch được tính trên trung bình các buổi đo trong {windowDays} ngày.",
+    "explain.vision": "Thị lực lấy từ phiếu khám; mỗi mắt trên {perEyeCap}/10 được tính là {perEyeCap}/10.",
+    "explain.refraction": "Khúc xạ tính từng mắt, lấy mắt có điểm lớn hơn.",
+    "trend.height.drop": "Chiều cao giảm từ {value} cm trở lên, hãy kiểm tra lại cách đo.",
+    "trend.bmi.category": "Phân loại BMI đã thay đổi.",
+    "trend.bp.rise": "Huyết áp tâm thu tăng từ {value} mmHg, hãy đo lại đúng quy trình và cân nhắc gặp bác sĩ.",
+    "trend.bp.high": "Huyết áp trung bình đã ở mức từ {systolic}/{diastolic}, hãy đo lại đúng quy trình và gặp bác sĩ.",
+    "trend.pulse.rise": "Mạch khi nghỉ tăng từ {value} lần/phút, nên đi khám nếu kéo dài.",
+    "trend.pulse.high": "Mạch khi nghỉ trung bình từ {pulse} lần/phút, nên khám tim mạch.",
+    "note.bmi": "Chỉ số BMI thuộc diện không gọi nhập ngũ theo Thông tư 68/2025/TT-BQP.",
+    "note.myopia": "Cận thị thuộc diện không gọi nhập ngũ theo Thông tư 68/2025/TT-BQP.",
+    "note.myopiaBoundary": "Cận {value} D ({eye}): cần Hội đồng khám xác định.",
+    "note.hyperopia": "Viễn thị thuộc diện không gọi nhập ngũ theo Thông tư 68/2025/TT-BQP."
+  }
+}
